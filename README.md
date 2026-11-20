@@ -1,12 +1,11 @@
 # Arkonyk — Marketing Website
 
-A fast, static marketing site for Arkonyk (payments intelligence — Descriptors.com, FeeSuite, and ARKITEKT). Plain HTML/CSS/JS — no build step, no dependencies — so it runs on any static host.
+A fast, static marketing site for Arkonyk (payments intelligence — Descriptors.com and ARKITEKT). Plain HTML/CSS/JS — no build step, no dependencies — so it runs on any static host.
 
 ## Pages
 - `index.html` — Landing page (hero, why-Arkonyk, solutions overview, CTA)
 - `products.html` — Products overview, plus one page per product:
   - `product-descriptors.html` — Descriptors.com
-  - `product-feesuite.html` — FeeSuite
   - `product-arkitekt.html` — ARKITEKT
 - `solutions.html` — Solutions overview, plus one page per audience:
   - `solutions-issuers.html`, `solutions-acquirers.html`, `solutions-payfacs.html`, `solutions-providers.html`, `solutions-merchants.html`
@@ -63,5 +62,5 @@ The contact form (on `contact.html`) posts to **FormSubmit** (`https://formsubmi
 
 ## Editing notes
 - **Brand palette and type** live as CSS variables at the top of `styles.css` — change colors/fonts in one place.
-- Product names shown publicly are **Descriptors.com**, **FeeSuite**, and **ARKITEKT**.
+- Product names shown publicly are **Descriptors.com** and **ARKITEKT**.
 - Before launch, replace any remaining placeholder content (stats, phone/email, etc.) with real details.
