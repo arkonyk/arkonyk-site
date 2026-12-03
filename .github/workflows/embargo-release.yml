@@ -1,0 +1,85 @@
+name: Scheduled release (embargoed content)
+
+# Publishes the David Press press release at 6:15 am ET on Tuesday, December 8, 2026.
+# The release is held on the branch embargo/david-press. At the scheduled time this
+# workflow merges that branch into main, deletes the branch, and deploys the site.
+# GitHub can start scheduled runs 5-30 minutes late, so the time is set ahead of the
+# 7:00 am LinkedIn post. If the branch no longer exists, the run does nothing.
+#
+# Manual override (Actions tab > this workflow > Run workflow):
+#   dry_run = true  (default) checks that the merge is clean, publishes nothing
+#   dry_run = false publishes immediately
+
+on:
+  schedule:
+    - cron: '15 11 8 12 *'   # 11:15 UTC = 6:15 am EST, Tue Dec 8
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Check only, do not publish'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  EMBARGO_BRANCH: embargo/david-press
+
+jobs:
+  release:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Merge embargoed branch into main
+        id: merge
+        run: |
+          set -e
+          if ! git ls-remote --exit-code --heads origin "$EMBARGO_BRANCH" >/dev/null; then
+            echo "No embargoed branch found; nothing to publish."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "$EMBARGO_BRANCH"
+          git merge --no-edit "origin/$EMBARGO_BRANCH"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            echo "Dry run: merge is clean. Nothing published."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git push origin HEAD:main
+          git push origin --delete "$EMBARGO_BRANCH"
+          echo "go=true" >> "$GITHUB_OUTPUT"
+
+      # A push made with the workflow's own token does not trigger deploy.yml,
+      # so this job deploys the merged site itself.
+      - name: Setup Pages
+        if: steps.merge.outputs.go == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        if: steps.merge.outputs.go == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        if: steps.merge.outputs.go == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
