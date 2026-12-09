@@ -32,6 +32,6 @@ Key facts:
 
 ## Company
 - [About](https://arkonyk.com/about.html): Mission, approach, and leadership.
-- [Newsroom](https://arkonyk.com/newsroom.html): Press releases and company announcements, including Ken Musante joining the Arkonyk advisory board (Oct 2026).
+- [Newsroom](https://arkonyk.com/newsroom.html): Press releases and company announcements, including advisory board appointments of Ken Musante (Oct 2026), Jeff White (Nov 2026) and David Press (Dec 2026), and Karen Coffey joining as Head of Client Services (Oct 2026).
 - [Contact](https://arkonyk.com/contact.html): Talk to Arkonyk.
 - [Trust & Security](https://arkonyk.com/trust.html): Architecture, data handling, and sub-processors.

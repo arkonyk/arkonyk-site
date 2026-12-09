@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://arkonyk.com/about.html</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://arkonyk.com/newsroom.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -202,6 +202,11 @@
   <url>
     <loc>https://arkonyk.com/press-jeff-white-joins-as-advisor.html</loc>
     <lastmod>2026-11-02</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://arkonyk.com/press-david-press-joins-advisory-board.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
