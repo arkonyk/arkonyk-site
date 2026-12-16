@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Study: 118 Chargebacks Prevented in 30 Days — Descriptors.com — Arkonyk</title>
+<meta name="description" content="Case study: a subscription merchant put five billing descriptors on Descriptors.com. In 30 days, 45 cardholders went to the merchant instead of the bank. 118 paid charges audited, none disputed. No API, no integration.">
+<link rel="canonical" href="https://arkonyk.com/case-study-chargebacks-prevented.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Arkonyk">
+<meta property="og:title" content="Case Study: 118 Chargebacks Prevented in 30 Days — Descriptors.com — Arkonyk">
+<meta property="og:description" content="Case study: a subscription merchant put five billing descriptors on Descriptors.com. In 30 days, 45 cardholders went to the merchant instead of the bank. 118 paid charges audited, none disputed. No API, no integration.">
+<meta property="og:url" content="https://arkonyk.com/case-study-chargebacks-prevented.html">
+<meta property="og:image" content="https://arkonyk.com/case-study-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Case Study: 118 Chargebacks Prevented in 30 Days — Descriptors.com — Arkonyk">
+<meta name="twitter:description" content="Case study: a subscription merchant put five billing descriptors on Descriptors.com. In 30 days, 45 cardholders went to the merchant instead of the bank. 118 paid charges audited, none disputed. No API, no integration.">
+<meta name="twitter:image" content="https://arkonyk.com/case-study-og.jpg">
+<link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=1">
+<script src="analytics.js?v=1"></script>
+<link rel="stylesheet" href="styles.css?v=15">
+<link rel="icon" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+.cs-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 30px; }
+.cs-stat { border-top: 2px solid var(--accent); padding-top: 12px; }
+.cs-num { font-family: var(--display); font-weight: 700; font-size: clamp(1.9rem, 3.2vw, 2.6rem); line-height: 1; color: var(--heading); }
+.cs-label { margin-top: 8px; font-size: .84rem; line-height: 1.45; color: var(--text-soft); }
+.cs-jump { display: none; margin-top: 26px; }
+@media (max-width: 900px) {
+  .cs-jump { display: block; }
+  #get-case-study { scroll-margin-top: 90px; }
+}
+@media (max-width: 560px) {
+  .cs-stats { grid-template-columns: 1fr; gap: 0; }
+  .cs-stat { display: grid; grid-template-columns: 76px 1fr; gap: 14px; align-items: center; padding: 14px 0; border-top: 1px solid var(--line-2); }
+  .cs-stat:first-child { border-top: 2px solid var(--accent); }
+  .cs-label { margin-top: 0; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html"><img class="brand-logo" src="logo-horizontal-white.svg" alt="Arkonyk"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li class="has-dropdown"><a href="products.html" class="active">Products</a>
+        <div class="dropdown">
+          <a href="product-descriptors.html"><span class="dd-name">Descriptors.com</span><span class="dd-sub">Solving Customer Confusion</span></a>
+          <a href="product-arkitekt.html"><span class="dd-name">ARKITEKT</span><span class="dd-sub">Global Payments By Design</span></a>
+        </div>
+      </li>
+      <li class="has-dropdown"><a href="solutions.html">Solutions</a>
+        <div class="dropdown">
+          <a href="solutions-issuers.html"><span class="dd-name">Issuers</span><span class="dd-sub">Banks &amp; financial institutions</span></a>
+          <a href="solutions-acquirers.html"><span class="dd-name">Acquirers &amp; ISOs</span><span class="dd-sub">Portfolio visibility &amp; retention</span></a>
+          <a href="solutions-payfacs.html"><span class="dd-name">PayFacs &amp; MORs</span><span class="dd-sub">Sub-merchant management at scale</span></a>
+          <a href="solutions-providers.html"><span class="dd-name">Solution Providers</span><span class="dd-sub">Fraud, risk &amp; dispute vendors</span></a>
+          <a href="solutions-merchants.html"><span class="dd-name">Merchants</span><span class="dd-sub">Any business that takes cards</span></a>
+        </div>
+      </li>
+      <li class="has-dropdown"><a href="about.html">Company</a>
+        <div class="dropdown">
+          <a href="about.html"><span class="dd-name">About Us</span><span class="dd-sub">Who we are</span></a>
+          <a href="insights.html"><span class="dd-name">Insights</span><span class="dd-sub">Analysis &amp; commentary</span></a>
+          <a href="newsroom.html"><span class="dd-name">Newsroom</span><span class="dd-sub">Press releases &amp; announcements</span></a>
+          <a href="contact.html"><span class="dd-name">Contact Us</span><span class="dd-sub">Get in touch</span></a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<!-- ===== Gated download ===== -->
+<section class="page-hero" style="padding-bottom:88px">
+  <img class="bg-monogram" src="monogram-white.svg" alt="" aria-hidden="true">
+  <div class="container" style="position:relative;z-index:2">
+    <div class="split" style="align-items:start">
+
+      <div>
+        <span class="eyebrow">Case study &middot; December 2026 &middot; Descriptors.com</span>
+        <h1 class="display" style="font-size:clamp(1.7rem,3vw,2.5rem)">118 chargebacks prevented in the first 30 days</h1>
+        <p class="lead" style="margin-top:16px">A direct-to-consumer subscription merchant put its five billing descriptors on Descriptors.com on 13 November 2026. Over the next 30 days, 45 cardholders who did not recognize a charge found the merchant&rsquo;s WhoBilled.Me page and asked the merchant for a refund, a cancellation or a receipt. The merchant audited 42 of them against its payment records: 118 paid charges, none disputed.</p>
+        <div class="cs-stats"><div class="cs-stat"><div class="cs-num">118</div><div class="cs-label">Chargebacks prevented in the first 30 days</div></div><div class="cs-stat"><div class="cs-num">45</div><div class="cs-label">Cardholders resolved the charge with the merchant, not the issuer</div></div><div class="cs-stat"><div class="cs-num">0</div><div class="cs-label">Chargebacks, alerts, RDR cases or fraud reports on the cardholders audited</div></div></div>
+        <p class="cs-jump"><a class="btn btn-primary btn-lg" href="#get-case-study">Get the case study <span class="arrow">&darr;</span></a></p>
+        <h2 style="font-size:1.05rem;margin-top:34px">What&rsquo;s inside</h2>
+        <ul style="list-style:none;margin-top:16px;display:grid;gap:12px;padding:0">
+          <li style="display:flex;gap:11px;color:var(--text-soft);font-size:.95rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:3px"><polyline points="20 6 9 17 4 12"/></svg> How the merchant went live in 24 hours, with no API and no integration</li>
+          <li style="display:flex;gap:11px;color:var(--text-soft);font-size:.95rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:3px"><polyline points="20 6 9 17 4 12"/></svg> The five steps from onboarding data to cardholder requests reaching the merchant&rsquo;s support team</li>
+          <li style="display:flex;gap:11px;color:var(--text-soft);font-size:.95rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:3px"><polyline points="20 6 9 17 4 12"/></svg> Day 30 results: page visits, requests, AI agent lookups, and how the 118 is counted</li>
+          <li style="display:flex;gap:11px;color:var(--text-soft);font-size:.95rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:3px"><polyline points="20 6 9 17 4 12"/></svg> Cost avoided and net saving against chargebacks and against pre-dispute alerts, with day 60 and day 90 projections</li>
+          <li style="display:flex;gap:11px;color:var(--text-soft);font-size:.95rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:3px"><polyline points="20 6 9 17 4 12"/></svg> What it means for acquirers, ISOs and merchants under Visa VAMP and Mastercard GMAP</li>
+        </ul>
+        <p style="margin-top:26px;font-size:.84rem;line-height:1.6;color:var(--text-soft)">The merchant is not named. The 118 counts each paid charge held by the 42 audited cardholders as a chargeback prevented; the method is set out in the document. Measured dispute counts follow at day 60 and day 90.</p>
+      </div>
+
+      <div>
+        <div class="card" id="get-case-study" style="padding:30px;border-color:var(--accent)">
+          <div style="display:flex;gap:16px;align-items:center;margin-bottom:22px">
+            <img src="case-study-preview.jpg" alt="Cover of the Descriptors.com case study, December 2026" style="width:68px;flex-shrink:0;border-radius:4px;border:1px solid var(--line);display:block">
+            <div>
+              <h3 style="margin:0 0 5px">Get the case study</h3>
+              <p style="margin:0;font-size:.9rem">Free, 5 pages, PDF. Downloads immediately.</p>
+            </div>
+          </div>
+
+<form id="sheet-form" class="form-grid" novalidate>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+            <div><label for="sf-name">Full name</label><input id="sf-name" name="name" type="text" autocomplete="name" required></div>
+            <div><label for="sf-email">Work email</label><input id="sf-email" name="email" type="email" autocomplete="email" required></div>
+            <div><label for="sf-company">Company</label><input id="sf-company" name="company" type="text" autocomplete="organization" required></div>
+            <p id="sf-error" role="alert" style="display:none;color:#ff6b6b;font-weight:600;font-size:.92rem;margin:0"></p>
+            <button class="btn btn-primary btn-lg" type="submit">Download the PDF <span class="arrow">&rarr;</span></button>
+            <p class="form-note">Work email required. By submitting, you agree to be contacted about Arkonyk. We never share your details.</p>
+          </form>
+
+          <div id="sf-done" style="display:none" role="status" aria-live="polite">
+            <p class="ark-success-title" style="color:var(--accent);font-weight:700;font-size:1.1rem;margin:0 0 8px">Your download is starting</p>
+            <p class="ark-success-text" style="margin:0 0 18px">If it doesn't begin automatically, use the link below. We'll follow up shortly &mdash; and if you'd like to talk before then, the contact form goes straight to us.</p>
+            <p style="margin:0"><a id="sf-again" class="plink" href="#">Download again <span class="arrow">&rarr;</span></a></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA band ===== -->
+<section>
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Want to see this on your own descriptors?</h2>
+        <p>Which merchants to board first, what onboarding takes, and what the numbers look like for your portfolio.</p>
+      </div>
+      <div class="cta-actions"><a class="btn btn-dark btn-lg" href="contact.html">Contact us <span class="arrow">&rarr;</span></a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo" src="logo-horizontal-white.svg" alt="Arkonyk">
+        <p>Payments intelligence for merchants, processors, acquirers, and enterprises.</p>
+        <div class="footer-contact">
+          <a href="mailto:info@arkonyk.com">info@arkonyk.com</a><br>
+          <a href="tel:+14194057711">419-405-7711</a><br>
+          1521 E Perkins Ave, Sandusky, OH 44870
+        </div>
+      </div>
+      <div class="footer-col"><h4>Products</h4><a href="product-descriptors.html">Descriptors.com</a><a href="product-arkitekt.html">ARKITEKT</a></div>
+      <div class="footer-col"><h4>Solutions</h4><a href="solutions-issuers.html">Issuers</a><a href="solutions-acquirers.html">Acquirers &amp; ISOs</a><a href="solutions-payfacs.html">PayFacs &amp; MORs</a><a href="solutions-providers.html">Solution Providers</a><a href="solutions-merchants.html">Merchants</a></div>
+      <div class="footer-col"><h4>Company</h4><a href="about.html">About</a><a href="insights.html">Insights</a><a href="newsroom.html">Newsroom</a><a href="contact.html">Contact Us</a><a href="privacy.html">Privacy Policy</a><a href="trust.html">Trust &amp; Security</a><a href="terms.html">Terms of Use</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Arkonyk, LLC All rights reserved.</span>
+      <span>Truth in Payments.</span>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+<script>
+(function () {
+  // The PDF is not hosted on this site. ENDPOINT validates the submission
+  // server-side, emails the lead via Resend, and only then emits the file.
+  var ENDPOINT = 'https://arkonyk-gate.vercel.app/api/case-study';
+
+  var form   = document.getElementById('sheet-form');
+  var errBox = document.getElementById('sf-error');
+  var done   = document.getElementById('sf-done');
+  var again  = document.getElementById('sf-again');
+  if (!form) return;
+
+  var lastUrl = null;
+
+  function showError(msg) {
+    errBox.textContent = msg;
+    errBox.style.display = 'block';
+  }
+
+  function saveBlob(blob) {
+    if (lastUrl) URL.revokeObjectURL(lastUrl);
+    lastUrl = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = lastUrl;
+    a.download = 'Descriptors.com_CaseStudy_Dec.2026.pdf';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    errBox.style.display = 'none';
+
+    var payload = {
+      name:    form.elements.name.value,
+      email:   form.elements.email.value,
+      company: form.elements.company.value,
+      website: form.elements.website.value
+    };
+
+    if (!payload.name.trim())    return showError('Please enter your full name.');
+    if (!payload.email.trim())   return showError('Please enter your work email address.');
+    if (!payload.company.trim()) return showError('Please enter your company name.');
+
+    var btn = form.querySelector('button[type="submit"]');
+    var label = btn.innerHTML;
+    btn.disabled = true;
+    btn.innerHTML = 'Preparing your download…';
+
+
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (r) {
+        var type = r.headers.get('content-type') || '';
+        if (r.ok && type.indexOf('application/pdf') !== -1) {
+          return r.blob().then(function (blob) {
+            saveBlob(blob);
+            try { (window.dataLayer = window.dataLayer || []).push({ event: 'case_study_download' }); if (window.gtag) window.gtag('event', 'case_study_download', { asset: 'descriptors_case_study_dec_2026' }); } catch (e) {}
+            form.style.display = 'none';
+            done.style.display = 'block';
+            again.addEventListener('click', function (ev) {
+              ev.preventDefault();
+              if (lastUrl) {
+                var a = document.createElement('a');
+                a.href = lastUrl;
+                a.download = 'Descriptors.com_CaseStudy_Dec.2026.pdf';
+                document.body.appendChild(a); a.click(); a.remove();
+              }
+            });
+          });
+        }
+        return r.json().catch(function () { return {}; }).then(function (data) {
+          showError(data.message || 'Something went wrong preparing your download. Please try again, or contact us directly.');
+          btn.disabled = false;
+          btn.innerHTML = label;
+        });
+      })
+      .catch(function () {
+        showError('We couldn’t reach the download service. Please try again, or use the contact form and we’ll email it to you.');
+        btn.disabled = false;
+        btn.innerHTML = label;
+      });
+  });
+})();
+</script>
+</body>
+</html>

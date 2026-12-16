@@ -29,6 +29,7 @@ Key facts:
 ## Insights
 - [Insights hub](https://arkonyk.com/insights.html): Analysis of VAMP, GMAP, dispute economics, and payment network rule changes.
 - [The Most Confusing Charges in America](https://arkonyk.com/confusing-charges-report.html): Free report analyzing 192,911 real billing descriptors.
+- [Case study: 118 chargebacks prevented in 30 days](https://arkonyk.com/case-study-chargebacks-prevented.html): A subscription merchant put five billing descriptors on Descriptors.com; in 30 days 45 cardholders resolved the charge with the merchant, and 118 audited paid charges had no disputes, alerts or fraud reports. Free PDF, December 2026.
 
 ## Company
 - [About](https://arkonyk.com/about.html): Mission, approach, and leadership.
