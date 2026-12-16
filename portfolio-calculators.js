@@ -4,7 +4,7 @@
      acquirer  — portfolio VAMP position (risk-only, no pricing)
      payfac    — MOR/PayFac VAMP position + fee & support savings
      issuer    — coverage-first cost-of-confusion avoidance
-     provider  — solution-provider revenue (revshare + managed fee)
+     provider  — solution-provider managed service fee
    Shared by the solutions pages and the standalone calculator
    pages. No dependencies. No-ops if no [data-calc] is present.
 
@@ -305,14 +305,13 @@
       } }
     },
 
-    /* ============ Solution Providers — revshare + managed fee ============
-       Program terms encoded here (Rick, 2026-08-17): the partner earns
-       30% of the $20/mo Descriptors.com subscription ($6 per client per
-       month) AND 100% of the management fee they charge for maintaining
-       the record (default $100/mo, fully editable). Straight arithmetic
-       on the client count — no enrollment scenarios. */
+    /* ============ Solution Providers — managed service fee ============
+       Models only the fee the partner sets and keeps for maintaining the
+       record (default $100/mo, fully editable). The partner program also
+       pays a recurring share of each subscription; that schedule is shared
+       directly with partners and is deliberately not published here
+       (Rick, 2026-12-16: no buy rates or program terms on the site). */
     provider: {
-      REVSHARE: 6,   // 30% of the $20 monthly subscription
       fields: {
         clients: { def: 500, min: 0 },   // clients enrolled
         mgmt:    { def: 100, min: 0 }    // monthly management fee, 100% retained
@@ -320,25 +319,20 @@
       adv: [],
       thresholds: null,
       compute: function (v) {
-        var rev = v.clients * this.REVSHARE;
-        var mg  = v.clients * v.mgmt;
-        return { per: this.REVSHARE + v.mgmt, rev: rev, mg: mg,
-                 total: rev + mg, annual: (rev + mg) * 12 };
+        var mg = v.clients * v.mgmt;
+        return { per: v.mgmt, mg: mg, total: mg, annual: mg * 12 };
       },
       render: function (v, m) {
         var meterBox = $("pc-meter"); if (meterBox) meterBox.innerHTML = "";
         $("pc-hero").textContent = v.clients > 0
-          ? money(m.annual) + " a year from " + num(v.clients) + " clients"
+          ? money(m.annual) + " a year in management fees from " + num(v.clients) + " clients"
           : "Enter the number of clients in your book";
         $("pc-hero-copy").innerHTML = v.clients > 0
-          ? "<strong>" + money(m.per) + " per client per month</strong> &mdash; you earn a <strong>$6 revenue share</strong> (30% of the $20 subscription) on every client, plus <strong>100% of your " + money(v.mgmt) +
-            " management fee</strong> for maintaining the record on their behalf."
-          : "You earn 30% of the $20 subscription plus all of your own management fee &mdash; the model just needs a client count.";
+          ? "<strong>" + money(m.per) + " per client per month</strong>, all of it yours, for maintaining the record on their behalf. The partner program pays a recurring share of each Descriptors.com subscription on top of this."
+          : "You keep all of your own management fee, and the partner program pays a recurring share of each subscription on top &mdash; the model just needs a client count.";
 
         var rows = [
-          { label: "Revenue share", sub: "$6 &times; " + num(v.clients) + " clients &mdash; 30% of the $20 subscription", val: m.rev, step: 3 },
-          { label: "Management fees", sub: money(v.mgmt) + " &times; " + num(v.clients) + " clients &mdash; 100% yours", val: m.mg, step: 4 },
-          { label: "Total", sub: money(m.per) + " per client per month", val: m.total, step: 5 }
+          { label: "Management fees", sub: money(v.mgmt) + " &times; " + num(v.clients) + " clients &mdash; 100% yours", val: m.mg, step: 4 }
         ];
         var maxVal = m.total || 1;
         $("pc-ladder").innerHTML = rows.map(function (r) {
@@ -354,10 +348,9 @@
           '</div>';
         }).join("");
 
-        $("pc-note").innerHTML = (v.clients > 0 && m.per > 0)
-          ? "At the " + money(v.mgmt) + " default, your managed service is <strong>" + (m.per > 0 ? Math.round(v.mgmt / m.per * 100) : 0) +
-            "% of the revenue</strong>. The subscription is the wedge &mdash; the service is the business, and you price the service."
-          : "Set a client count and a management fee to see the split.";
+        $("pc-note").innerHTML = (v.clients > 0 && v.mgmt > 0)
+          ? "This models your managed service only. The recurring share of each subscription is paid on top; <a href=\"contact.html\">ask us for the partner schedule</a>. The subscription is the wedge &mdash; the service is the business, and you price the service."
+          : "Set a client count and a management fee to see the total.";
       },
       cta: { href: "contact.html", track: function (v, m) {
         return { clients: v.clients, mgmt_fee: v.mgmt, annual_total: Math.round(m.annual) };

@@ -25,6 +25,24 @@
 <link rel="stylesheet" href="styles.css?v=15">
 <link rel="icon" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+/* Product page blocks added 2026-12-16 */
+.grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.grid-4 .card { padding: 24px 22px; }
+.grid-4 .card .ptag { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+.section-light .grid-4 .card .ptag, .section-light .grid-2 .card .ptag { color: var(--accent-deep); }
+.grid-4 .card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.grid-4 .card p { font-size: .92rem; }
+.door-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.door { display: flex; flex-direction: column; padding: 22px 20px; }
+.door .ptag { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+.door p { font-size: .9rem; flex: 1; }
+.door .plink { margin-top: 18px; font-weight: 600; font-size: .84rem; color: var(--heading); display: inline-flex; gap: 6px; }
+.door:hover .plink { color: var(--accent); }
+@media (max-width: 1100px) { .door-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .door-grid, .grid-4 { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -68,9 +86,9 @@
     <h1 class="display" style="font-size:clamp(2rem,4vw,3.2rem)">Solving the customer confusion behind disputes</h1>
     <p class="lead">The descriptor is the merchant name a cardholder sees on their statement &mdash; and one of the most overlooked causes of disputes. Descriptors.com maps every cryptic charge to a verified merchant, so customers, banks, and issuers recognize it on sight. No API. No integration. No processor change.</p>
     <div style="margin-top:26px;display:flex;gap:14px;flex-wrap:wrap">
-      <a class="btn btn-primary btn-lg" href="https://www.descriptors.com" target="_blank" rel="noopener">Become an Early Adopter <span class="arrow">&rarr;</span></a>
-      <a class="btn btn-outline btn-lg" href="descriptors-calculator.html">Value calculator <span class="arrow">&rarr;</span></a>
-      <a class="btn btn-outline btn-lg" href="confusing-charges-report.html">Get the free report <span class="arrow">&rarr;</span></a>
+      <a class="btn btn-primary btn-lg" href="https://www.descriptors.com" target="_blank" rel="noopener">Claim your descriptor <span class="arrow">&rarr;</span></a>
+      <a class="btn btn-outline btn-lg" href="contact.html">Board a portfolio <span class="arrow">&rarr;</span></a>
+      <a class="btn btn-outline btn-lg" href="case-study-chargebacks-prevented.html">Read the case study <span class="arrow">&rarr;</span></a>
     </div>
   </div>
 </section>
@@ -115,7 +133,7 @@
     <div class="stats">
       <div class="stat"><div class="num">61<span>%</span></div><div class="lbl">of disputes trace to vague merchant descriptions &mdash; not fraud</div></div>
       <div class="stat"><div class="num">20<span> min</span></div><div class="lbl">for a merchant to claim and enrich &mdash; no developers</div></div>
-      <div class="stat"><div class="num">$20<span>/mo</span></div><div class="lbl">per descriptor &mdash; less than one chargeback</div></div>
+      <div class="stat"><div class="num">118</div><div class="lbl">chargebacks prevented for one merchant in its first 30 days &middot; <a href="case-study-chargebacks-prevented.html" style="color:var(--accent-deep);font-weight:600">case study</a></div></div>
       <div class="stat"><div class="num">0<span> APIs</span></div><div class="lbl">no code, no integration, no processor change</div></div>
     </div>
   </div>
@@ -153,7 +171,7 @@
     </div>
     <div class="card" style="border-color:var(--accent);margin-top:22px">
       <h3>The insight</h3>
-      <p>Issuers report that <strong>95% of the time, a dispute can be prevented with static merchant identity alone</strong> &mdash; no receipt-level or order-level data required. Integration-based tools serve the largest merchants well. The other 97% need a path with no integration at all. That is the gap Descriptors.com fills.</p>
+      <p>These tools fail on integration, not intent: each one asks the merchant to build something. They serve the largest merchants well. Everyone else needs a path with no integration at all. That is the gap Descriptors.com fills.</p>
     </div>
   </div>
 </section>
@@ -166,7 +184,7 @@
         <span class="eyebrow">What it is</span>
         <h2>One shared answer to &ldquo;what is this charge?&rdquo;</h2>
         <p class="lead" style="margin-top:14px">Descriptors.com is a neutral data layer built to solve customer confusion at the source &mdash; connecting issuers, acquirers &amp; ISOs, merchants, and cardholders around one verified record of who is behind every charge. Descriptors are sourced from the acquirers and ISOs who know their portfolios best, enriched by merchants who know their own businesses best, and made available so the whole ecosystem can resolve confusion at the source.</p>
-        <p style="margin-top:14px">Every descriptor maps to a real, verified business a cardholder can recognize in seconds &mdash; sourced from the acquirers who boarded the merchant. Never scraped. Never AI-guessed.</p>
+        <p style="margin-top:14px">A verified profile maps the descriptor to a real business a cardholder can recognize in seconds. It is built from data supplied by the acquirer that boarded the merchant and by the merchant itself. Verified profiles are never scraped and never AI-guessed, and only they carry the Verified mark.</p>
         <ul>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Register, validate &amp; manage descriptor portfolios</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Associate verified logos &amp; business info; identify conflicts</li>
@@ -208,6 +226,42 @@
   </div>
 </section>
 
+<!-- ===== Case study ===== -->
+<section style="padding:84px 0">
+  <div class="container">
+    <div class="split" style="align-items:center;gap:48px">
+      <div>
+        <span class="eyebrow">Case study &middot; December 2026</span>
+        <h2 style="font-size:clamp(1.4rem,2.4vw,2rem)">118 chargebacks prevented in the first 30 days</h2>
+        <p class="lead" style="margin-top:14px">A subscription merchant put five billing descriptors on Descriptors.com and was live in 24 hours. In 30 days, 45 cardholders who did not recognize a charge went to the merchant instead of the bank. The merchant audited 42 of them: 118 paid charges, none disputed.</p>
+        <div style="margin-top:24px"><a class="btn btn-primary btn-lg" href="case-study-chargebacks-prevented.html">Get the case study <span class="arrow">&rarr;</span></a></div>
+      </div>
+      <div>
+        <a href="case-study-chargebacks-prevented.html" aria-label="Get the Descriptors.com case study">
+          <img src="case-study-preview.jpg" alt="Cover of the Descriptors.com case study, December 2026" loading="lazy" style="width:100%;max-width:320px;border-radius:10px;display:block;margin:0 auto;box-shadow:0 18px 50px rgba(0,0,0,.4)">
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== How cardholders find the profile ===== -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Reach</span>
+      <h2 style="font-size:clamp(1.5rem,2.7vw,2.2rem)">How cardholders find the profile</h2>
+      <p class="lead" style="margin-top:14px">A profile nobody finds prevents nothing. Cardholders investigate a charge two ways: they search, or they go to their bank. Four things put the merchant&rsquo;s profile on both paths.</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card"><div class="ptag">01</div><h3>SEO and agentic SEO</h3><p>A 30/60/90-day process. Every profile is submitted to search engines and AI assistants, then tracked and tuned.</p></div>
+      <div class="card"><div class="ptag">02</div><h3>Merchant backlinks</h3><p>Enrolled merchants link their own sites to their profiles. That establishes the authority that lifts ranking.</p></div>
+      <div class="card"><div class="ptag">03</div><h3>AI-readable profiles</h3><p>Profiles are written and structured so AI assistants can read them and answer &ldquo;who charged me?&rdquo; correctly. Agents can also query them through the WhoBilled.me API and MCP connector.</p></div>
+      <div class="card"><div class="ptag">04</div><h3>Issuer partners</h3><p>Cardholders who start at their bank reach the same profile through the bank&rsquo;s own service and digital channels.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== Why it works ===== -->
 <section>
   <div class="container">
@@ -235,7 +289,7 @@
       </div>
       <div class="card" style="grid-column:1/-1">
         <h3>Priced so everyone participates</h3>
-        <p>$20/month per descriptor &mdash; less than the cost of a single chargeback, and low enough that an entire portfolio can be included rather than just the top tier. A solution to customer confusion only works if it reaches the merchants causing the confusion.</p>
+        <p>Less than the cost of a single chargeback, and low enough that an entire portfolio can be included rather than just the top tier. A merchant who enrolls directly pays $20 a month per descriptor; merchants boarded by a partner are priced by that partner. A solution to customer confusion only works if it reaches the merchants causing the confusion.</p>
       </div>
     </div>
   </div>
@@ -320,6 +374,48 @@
   </div>
 </section>
 
+<!-- ===== Cases ===== -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Cases</span>
+      <h2 style="font-size:clamp(1.5rem,2.7vw,2.2rem)">From recognizing the charge to resolving it</h2>
+      <p class="lead" style="margin-top:14px">A profile identifies the merchant. A case is what happens next: the cardholder asks the merchant for something, and the request is delivered to the merchant&rsquo;s support team to resolve.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="ptag">Consumer-sourced cases</div>
+        <h3 style="margin-top:8px">The cardholder searched</h3>
+        <p style="margin-top:10px">The cardholder finds the profile through a search engine or an AI assistant and submits a request for a receipt, a refund or a cancellation. Live today on WhoBilled.me.</p>
+      </div>
+      <div class="card">
+        <div class="ptag">Issuer-sourced cases</div>
+        <h3 style="margin-top:8px">The cardholder went to their bank</h3>
+        <p style="margin-top:10px">Through our issuer partners, the cardholder&rsquo;s question is routed to the merchant before a dispute is filed, so the merchant can answer it first. Rolling out with issuer partners.</p>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:30px;max-width:72ch">A charge the merchant resolves directly with the cardholder never becomes a dispute or a fraud report. The merchant handles it on its own refund and cancellation terms.</p>
+  </div>
+</section>
+
+<!-- ===== Issuer integration levels ===== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">For issuers</span>
+      <h2 style="font-size:clamp(1.5rem,2.7vw,2.2rem)">Four levels, from no integration to full API</h2>
+      <p class="lead" style="margin-top:14px">Most banking apps offer a cardholder one option on an unfamiliar charge: dispute it. Verified merchant data adds three more: request a receipt, request a refund, cancel the order or subscription.</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card"><div class="ptag">01 &middot; No integration</div><h3>Consumer direct</h3><p>Cardholders find the merchant themselves through search engines and AI assistants, before they contact the bank.</p></div>
+      <div class="card"><div class="ptag">02 &middot; No integration</div><h3>Browser lookup</h3><p>Service agents look up a descriptor on Descriptors.com or WhoBilled.me while the cardholder is on the line. Available now.</p></div>
+      <div class="card"><div class="ptag">03 &middot; Light integration</div><h3>Embedded</h3><p>WhoBilled.me presented inside digital banking in an iFrame. We host and maintain it. No cardholder data is shared.</p></div>
+      <div class="card"><div class="ptag">04 &middot; Full integration</div><h3>API</h3><p>Profile data and resolution options delivered by API and rendered in the issuer&rsquo;s own design, at the transaction detail.</p></div>
+    </div>
+    <p style="margin-top:26px"><a class="plink" href="solutions-issuers.html" style="font-weight:600;color:var(--heading)">Issuer solutions <span class="arrow">&rarr;</span></a></p>
+  </div>
+</section>
+
 <!-- ===== Product sheet ===== -->
 <section class="section-light" style="padding:72px 0">
   <div class="container">
@@ -336,19 +432,6 @@
         </a>
       </div>
     </div>
-    <div class="split" style="align-items:center;gap:48px;margin-top:72px">
-      <div>
-        <a href="case-study-chargebacks-prevented.html" aria-label="Get the Descriptors.com case study">
-          <img src="case-study-preview.jpg" alt="Cover of the Descriptors.com case study, December 2026" loading="lazy" style="width:100%;max-width:340px;border-radius:10px;display:block;margin:0 auto;box-shadow:0 18px 50px rgba(12,14,16,.16)">
-        </a>
-      </div>
-      <div>
-        <span class="eyebrow">Case study &middot; December 2026</span>
-        <h2 style="font-size:clamp(1.4rem,2.4vw,2rem)">118 chargebacks prevented in the first 30 days</h2>
-        <p class="lead" style="margin-top:14px">A subscription merchant put five billing descriptors on Descriptors.com. In 30 days, 45 cardholders who did not recognize a charge went to the merchant instead of the bank. The merchant audited 42 of them: 118 paid charges, none disputed. No API and no integration.</p>
-        <div style="margin-top:24px"><a class="btn btn-primary btn-lg" href="case-study-chargebacks-prevented.html">Get the case study <span class="arrow">&rarr;</span></a></div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -359,25 +442,12 @@
       <span class="eyebrow">Who it's for</span>
       <h2>Value across the ecosystem</h2>
     </div>
-    <div class="grid grid-3">
-      <div class="card product">
-        <h3>Merchants</h3>
-        <div class="ptag">Recognition</div>
-        <p>Make every charge instantly recognizable &mdash; quickly, easily, and inexpensively &mdash; and stop disputes before they start.</p>
-        <a class="plink" href="solutions-merchants.html">Merchant solutions <span class="arrow">&rarr;</span></a>
-      </div>
-      <div class="card product">
-        <h3>Acquirers &amp; ISOs</h3>
-        <div class="ptag">Portfolio health</div>
-        <p>Board an entire portfolio from data you already hold, reduce dispute-driven risk, and lower attrition &mdash; with the majority of the retail price retained as a new revenue line.</p>
-        <a class="plink" href="solutions-acquirers.html">Acquirer &amp; ISO solutions <span class="arrow">&rarr;</span></a>
-      </div>
-      <div class="card product">
-        <h3>Issuers</h3>
-        <div class="ptag">Resolution</div>
-        <p>Give service teams and cardholders a trusted source to identify a charge at the point of statement review &mdash; before it becomes a dispute.</p>
-        <a class="plink" href="solutions-issuers.html">Issuer solutions <span class="arrow">&rarr;</span></a>
-      </div>
+    <div class="door-grid">
+      <a class="card door" href="solutions-acquirers.html"><div class="ptag">Acquirers &amp; ISOs</div><p>Board an entire portfolio from data you already hold, reduce dispute-driven risk, and lower attrition, with the majority of the retail price retained as a new revenue line.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+      <a class="card door" href="solutions-payfacs.html"><div class="ptag">PayFacs &amp; MORs</div><p>Board sub-merchants and sellers at platform level, with no merchant integration, under the same partner program.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+      <a class="card door" href="solutions-providers.html"><div class="ptag">Solution providers</div><p>Resell it to your clients, or maintain their profiles and handle their requests as a managed service.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+      <a class="card door" href="solutions-merchants.html"><div class="ptag">Merchants</div><p>Make every charge recognizable and receive cardholder requests directly, before they become disputes.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+      <a class="card door" href="solutions-issuers.html"><div class="ptag">Issuers</div><p>Give service teams and cardholders a trusted source to identify a charge at the point of statement review.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
     </div>
   </div>
 </section>
@@ -455,9 +525,9 @@
       <div>
         <h2>Make every charge recognizable</h2>
         <p>Verify one descriptor or an entire portfolio. Enroll today, live tomorrow &mdash; no API, no integration, no processor change.</p>
-        <p style="margin-top:10px"><a href="confusing-charges-report.html" style="color:#042020;font-weight:700;text-decoration:underline">Or read the Most Confusing Charges Report &rarr;</a></p>
+        <p style="margin-top:10px"><a href="contact.html" style="color:#042020;font-weight:700;text-decoration:underline">Boarding a portfolio? Talk to us &rarr;</a></p>
       </div>
-      <div class="cta-actions"><a class="btn btn-dark btn-lg" href="https://www.descriptors.com" target="_blank" rel="noopener">Become an Early Adopter <span class="arrow">&rarr;</span></a></div>
+      <div class="cta-actions"><a class="btn btn-dark btn-lg" href="https://www.descriptors.com" target="_blank" rel="noopener">Claim your descriptor <span class="arrow">&rarr;</span></a></div>
     </div>
   </div>
 </section>

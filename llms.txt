@@ -18,7 +18,7 @@ Key facts:
 - [Issuers](https://arkonyk.com/solutions-issuers.html): Reduce dispute volume and "what is this charge?" call-center load with enriched merchant data.
 - [Acquirers & ISOs](https://arkonyk.com/solutions-acquirers.html): Portfolio VAMP health, descriptor validation, and a new per-descriptor revenue line.
 - [PayFacs & MORs](https://arkonyk.com/solutions-payfacs.html): Sub-merchant descriptor management at portfolio scale under event-based VAMP thresholds.
-- [Solution Providers](https://arkonyk.com/solutions-providers.html): Resell or manage Descriptors.com with a 30% revenue share plus management fees.
+- [Solution Providers](https://arkonyk.com/solutions-providers.html): Resell or manage Descriptors.com for clients: a recurring share of each subscription plus management fees the provider sets and keeps.
 - [Merchants](https://arkonyk.com/solutions-merchants.html): Claim and enrich your own descriptor for $20/month so customers recognize your charges.
 
 ## Tools

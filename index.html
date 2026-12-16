@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arkonyk — Truth in Payments</title>
-<meta name="description" content="Arkonyk is a payments intelligence company. Descriptors.com and ARKITEKT help merchants, processors, acquirers, and enterprises reduce costs, lift authorization rates, and cut disputes.">
+<meta name="description" content="Arkonyk is a payments intelligence company. Descriptors.com gives every billing descriptor a verified merchant identity so cardholders resolve charges with the merchant instead of disputing them. No API, no integration.">
 <!-- Search console verification. Replace the content values, or use DNS TXT
      verification instead and delete these two lines entirely. -->
 <meta name="google-site-verification" content="">
@@ -13,14 +13,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Arkonyk">
 <meta property="og:title" content="Arkonyk — Truth in Payments">
-<meta property="og:description" content="Arkonyk is a payments intelligence company. Descriptors.com and ARKITEKT help merchants, processors, acquirers, and enterprises reduce costs, lift authorization rates, and cut disputes.">
+<meta property="og:description" content="Arkonyk is a payments intelligence company. Descriptors.com gives every billing descriptor a verified merchant identity so cardholders resolve charges with the merchant instead of disputing them. No API, no integration.">
 <meta property="og:url" content="https://arkonyk.com/">
 <meta property="og:image" content="https://arkonyk.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Arkonyk — Truth in Payments">
-<meta name="twitter:description" content="Arkonyk is a payments intelligence company. Descriptors.com and ARKITEKT help merchants, processors, acquirers, and enterprises reduce costs, lift authorization rates, and cut disputes.">
+<meta name="twitter:description" content="Arkonyk is a payments intelligence company. Descriptors.com gives every billing descriptor a verified merchant identity so cardholders resolve charges with the merchant instead of disputing them. No API, no integration.">
 <meta name="twitter:image" content="https://arkonyk.com/og-image.png">
 <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,7 +38,7 @@
   "url": "https://arkonyk.com/",
   "logo": "https://arkonyk.com/og-image.png",
   "slogan": "Truth in Payments",
-  "description": "Arkonyk is a payments intelligence company. Descriptors.com and ARKITEKT help merchants, processors, acquirers, and enterprises reduce costs, lift authorization rates, and cut disputes.",
+  "description": "Arkonyk is a payments intelligence company. Descriptors.com gives every billing descriptor a verified merchant identity so cardholders resolve charges with the merchant instead of disputing them. No API, no integration.",
   "email": "info@arkonyk.com",
   "telephone": "+1-419-405-7711",
   "address": {
@@ -58,6 +58,36 @@
   ]
 }
 </script>
+<style>
+/* Homepage blocks added 2026-12-16 */
+.door-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.door { display: flex; flex-direction: column; padding: 22px 20px; }
+.door .ptag { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+.door p { font-size: .9rem; flex: 1; }
+.door .plink { margin-top: 18px; font-weight: 600; font-size: .84rem; color: var(--heading); display: inline-flex; gap: 6px; }
+.door:hover .plink { color: var(--accent); }
+.proof { display: grid; grid-template-columns: 112px 1fr; gap: 22px; align-items: start; }
+.proof img { width: 112px; border-radius: 6px; border: 1px solid var(--line-light); display: block; }
+.proof .ptag { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-deep); margin-bottom: 8px; }
+.proof h3 { font-size: 1.12rem; text-transform: none; line-height: 1.25; }
+.proof p { margin-top: 8px; font-size: .92rem; }
+.proof .plink { display: inline-flex; gap: 6px; margin-top: 14px; font-weight: 600; font-size: .88rem; color: var(--ink); }
+.news-list { margin-top: 44px; border-top: 1px solid var(--line-light); padding-top: 26px; }
+.news-list .ptag { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+.news-list a { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line-light); color: var(--ink); font-weight: 500; }
+.news-list a span:first-child { color: var(--ink-soft); font-weight: 400; font-size: .88rem; }
+.news-list a:hover { color: var(--accent-deep); }
+.news-list a.all { display: inline-flex; gap: 6px; border-bottom: none; font-weight: 600; font-size: .9rem; padding-top: 18px; }
+.news-list a.all span { color: inherit; font-size: inherit; font-weight: inherit; }
+@media (max-width: 1100px) { .door-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .door-grid { grid-template-columns: 1fr; }
+  .proof { grid-template-columns: 84px 1fr; gap: 16px; }
+  .proof img { width: 84px; }
+  .news-list a { grid-template-columns: 1fr; gap: 2px; }
+}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -92,14 +122,15 @@
   </div>
 </header>
 
-<!-- ===== Hero ===== -->
+<!-- ===== Hero (2026-12-16: leads with Descriptors.com) ===== -->
 <section class="hero">
   <img class="bg-monogram" src="monogram-white.svg" alt="" aria-hidden="true">
   <div class="container hero-inner">
     <h1 class="display">Truth in<br><em>Payments</em>.</h1>
-    <p class="lead">Payments run on confusion, hidden costs, and vendor-driven advice &mdash; and the industry prices all three in as the cost of doing business. We treat them as defects. Defects can be fixed.</p>
+    <p class="lead">Most disputes are not fraud. They start when a cardholder cannot tell who charged them, and the only option their bank offers is to dispute. Descriptors.com gives every billing descriptor a verified merchant identity and a direct path to the merchant, with no API and no integration.</p>
     <div class="hero-cta">
-      <a class="btn btn-primary btn-lg" href="solutions.html">Explore our Solutions <span class="arrow">→</span></a>
+      <a class="btn btn-primary btn-lg" href="product-descriptors.html">See Descriptors.com <span class="arrow">→</span></a>
+      <a class="btn btn-outline btn-lg" href="case-study-chargebacks-prevented.html">Read the case study <span class="arrow">→</span></a>
     </div>
     <p class="hero-note">Founded and run by operators from Visa, Verifi, CardinalCommerce, Signifyd, Elavon and Global Payments.</p>
   </div>
@@ -116,28 +147,110 @@
   </div>
 </div>
 
-<!-- ===== Solutions (Hallmark pass 2026-09-05: one pass, real hierarchy —
-     Descriptors.com featured, ARKITEKT as a row; the three
-     identical cards + three repeated bands that followed are gone) ===== -->
+<!-- ===== Proof strip ===== -->
+<section class="section-light" style="padding:64px 0">
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><div class="num">61<span>%</span></div><div class="lbl">of disputes trace to customer confusion, not fraud</div></div>
+      <div class="stat"><div class="num">118</div><div class="lbl">chargebacks prevented for one merchant in its first 30 days &middot; <a href="case-study-chargebacks-prevented.html" style="color:var(--accent-deep);font-weight:600">case study</a></div></div>
+      <div class="stat"><div class="num">24<span> hrs</span></div><div class="lbl">from onboarding data to live merchant profiles</div></div>
+      <div class="stat"><div class="num">0<span> APIs</span></div><div class="lbl">no code, no integration, no processor change</div></div>
+    </div>
+    <p style="margin-top:22px;font-size:.8rem;color:var(--ink-soft)">61%: Srii Srinivasan, co-founder and former CEO, Chargeback Gurus, 2025. 118 and 24 hours: Descriptors.com case study, December 2026.</p>
+  </div>
+</section>
+
+<!-- ===== Descriptors.com ===== -->
 <section>
   <div class="container">
-    <div class="section-head" style="max-width:none">
-      <h2>Solutions that drive progress.</h2>
-      <p class="lead">Each can be purchased independently, but they&rsquo;re designed to work together as a comprehensive payment optimization platform.</p>
-    </div>
-
-    <div class="sol-featured">
+    <div class="sol-featured" style="border-bottom:none;padding-bottom:0">
       <div>
         <img class="product-card-logo" src="descriptors-white.png" alt="Descriptors.com">
         <div class="ptag">Solving Customer Confusion</div>
         <h3 class="sol-h">The end of &ldquo;I don&rsquo;t recognize this charge.&rdquo;</h3>
-        <p>Millions of people stare at a statement line every month and cannot tell who charged them. The industry prices that confusion in as a cost of doing business &mdash; we treat it as a defect, and defects can be fixed. Descriptors.com is the registry where merchants declare who they are, so every charge can explain itself and the dispute button stops being the bank&rsquo;s only answer.</p>
+        <p>Millions of people look at a statement line every month and cannot tell who charged them. Descriptors.com is the registry where each billing descriptor maps to a verified merchant profile: name, logo, what the business sells, how to reach it, and the options to request a receipt, a refund or a cancellation. Acquirers board their portfolios from data they already hold. Merchants enrich their own profiles in about 20 minutes.</p>
         <p class="sol-cite">&ldquo;61% of disputes are due to vague merchant descriptions or lack of information, not actual fraud.&rdquo; <span>&mdash; Srii Srinivasan, co-founder and former CEO, Chargeback Gurus, 2025</span></p>
         <p style="margin-top:22px"><a class="btn btn-primary" href="product-descriptors.html">See Descriptors.com <span class="arrow">&rarr;</span></a></p>
       </div>
       <div><picture><source srcset="descriptors-illustration.webp?v=2" type="image/webp"><img class="product-illustration" src="descriptors-illustration.png?v=2" width="1000" height="1000" alt="Descriptors.com connects issuers, acquirers, merchants, and cardholders on one payment data layer" loading="lazy"></picture></div>
     </div>
+  </div>
+</section>
 
+<!-- ===== Two paths ===== -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How it reaches the cardholder</span>
+      <h2 style="font-size:clamp(1.5rem,2.8vw,2.2rem)">Cardholders investigate a charge two ways. We are on both.</h2>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="ptag" style="color:var(--accent-deep)">Path 1</div>
+        <h3 style="margin-top:8px">They search</h3>
+        <p style="margin-top:10px">The statement line goes into a search engine or an AI assistant. The merchant&rsquo;s profile on WhoBilled.me, the public lookup site powered by Descriptors.com, is built to be the answer they find.</p>
+      </div>
+      <div class="card">
+        <div class="ptag" style="color:var(--accent-deep)">Path 2</div>
+        <h3 style="margin-top:8px">They go to their bank</h3>
+        <p style="margin-top:10px">Issuer service teams and digital banking channels use the same verified profile to identify the merchant, so the bank has more to offer than &ldquo;dispute this transaction.&rdquo;</p>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:30px;max-width:72ch">Either way the cardholder reaches the merchant and can request a receipt, a refund or a cancellation. The merchant resolves it as a support request, before a dispute or a fraud report exists.</p>
+  </div>
+</section>
+
+<!-- ===== Audience doors ===== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Who it&rsquo;s for</span>
+      <h2 style="font-size:clamp(1.5rem,2.8vw,2.2rem)">One record of merchant identity, five ways in.</h2>
+    </div>
+    <div class="door-grid">
+      <a class="card door" href="solutions-acquirers.html"><div class="ptag">Acquirers &amp; ISOs</div><p>Board a whole portfolio from data you already hold. Lower dispute-driven risk and a new recurring revenue line.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+      <a class="card door" href="solutions-payfacs.html"><div class="ptag">PayFacs &amp; MORs</div><p>Board sub-merchants and sellers at platform level, with no merchant integration.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+      <a class="card door" href="solutions-providers.html"><div class="ptag">Solution providers</div><p>Resell it to your clients, or run their profiles for them as a managed service.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+      <a class="card door" href="solutions-merchants.html"><div class="ptag">Merchants</div><p>Claim your descriptor and enrich it in about 20 minutes. $20 a month per descriptor when you enroll directly.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+      <a class="card door" href="solutions-issuers.html"><div class="ptag">Issuers</div><p>Give cardholders and service teams a trusted source to identify a charge, from a browser lookup to a full API.</p><span class="plink">See solutions <span class="arrow">&rarr;</span></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Proof and news ===== -->
+<section class="section-light">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Evidence</span>
+      <h2 style="font-size:clamp(1.5rem,2.8vw,2.2rem)">The data, and the first results.</h2>
+    </div>
+    <div class="grid grid-2">
+      <a class="card proof" href="case-study-chargebacks-prevented.html">
+        <img src="case-study-preview.jpg" alt="Cover of the Descriptors.com case study, December 2026" loading="lazy">
+        <div><div class="ptag">Case study &middot; December 2026</div><h3>118 chargebacks prevented in the first 30 days</h3><p>A subscription merchant, five descriptors, live in 24 hours. 45 cardholders went to the merchant instead of the bank.</p><span class="plink">Get the case study <span class="arrow">&rarr;</span></span></div>
+      </a>
+      <a class="card proof" href="confusing-charges-report.html">
+        <img src="report-preview.jpg" alt="Cover of the WhoBilled.me Most Confusing Charges Report, Q3 2026" loading="lazy">
+        <div><div class="ptag">Report &middot; Q3 2026</div><h3>The Most Confusing Charges in America</h3><p>192,911 real billing descriptors analyzed. Nearly a third cannot be traced to the business behind them.</p><span class="plink">Get the free report <span class="arrow">&rarr;</span></span></div>
+      </a>
+    </div>
+    <div class="news-list">
+      <div class="ptag" style="color:var(--accent-deep)">From the newsroom</div>
+      <a href="press-david-press-joins-advisory-board.html"><span>December 2026</span>Payments veteran David Press joins Arkonyk advisory board</a>
+      <a href="press-jeff-white-joins-as-advisor.html"><span>November 2026</span>Payments veteran Jeff White joins Arkonyk as advisor</a>
+      <a href="press-ken-musante-joins-advisory-board.html"><span>October 2026</span>Payments veteran Ken Musante joins Arkonyk advisory board</a>
+      <a class="all" href="newsroom.html">All announcements <span class="arrow">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ARKITEKT ===== -->
+<section>
+  <div class="container">
+    <div class="section-head" style="max-width:none;margin-bottom:20px">
+      <span class="eyebrow">Also from Arkonyk</span>
+      <h2 style="font-size:clamp(1.5rem,2.8vw,2.2rem)">Payments strategy from people who have run it.</h2>
+    </div>
     <div class="sol-row">
       <div><img src="product-arkitekt-white.png" alt="ARKITEKT"><div class="ptag">Global Payments By Design</div></div>
       <div>
@@ -149,8 +262,8 @@
   </div>
 </section>
 
-<!-- ===== CTA band ===== -->
-<section id="benchmark">
+<!-- ===== ARKITEKT benchmark ===== -->
+<section id="benchmark" style="padding-top:0">
   <div class="container">
     <div class="split">
       <div>
